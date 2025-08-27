@@ -1,0 +1,131 @@
+* {
+    margin: 0%;
+}
+
+.logos {
+    fill: red;
+    height: 7vh;
+    width: 7vh;
+    padding-left: 2vh;
+}
+
+header {
+    display: flex;
+    gap: 5%;
+    align-items: center;
+    background-color: #b3f0ff;
+    height: 10vh;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    gap: 3%;
+    align-items: center;
+    padding-bottom: 1vh;
+    padding-top: 0.5vh;
+}
+
+#vector {
+    margin-top: 2.6vh;
+    width: 100vh;
+}
+
+.localizacao {
+    fill: black;
+    height: 4vh;
+    margin-left: 60vh;
+    padding-top: 1vh;
+}
+
+.pesquisa {
+    fill: black;
+    height: 4vh;
+    padding-top: 1vh;
+}
+
+#surfista {
+    height: 100vh;
+    background-image: url(surfista.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#promo {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+}
+
+#catalogo {
+    margin-top: 7vh;
+    background-color: red;
+    height: 45vh;
+    width: 90vh;
+}
+
+#abas {
+    display: flex;
+    justify-content: center;
+    padding-top: 1vh;
+    padding-left: 1vh;
+    font-weight: bolder;
+    color: black;
+}
+
+a {
+    text-decoration: none
+}
+
+#moletom {
+    height: 40vh;
+    width: 40vh;
+    margin-left: 4.5vh;
+}
+
+#blusa {
+    height: 40vh;
+    width: 40vh;
+}
+
+#about {
+    height: 90vh;
+    background-color: #b3f0ff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#patins {
+    height: 80vh;
+    width: 55vh;
+    margin-top: 6vh;
+    margin-left: 52vh;
+}
+
+h1 {
+    padding-top: 0.7vh;
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    margin-top: 6.7vh;
+    margin-left: 4vh;
+}
+
+
+#texto {
+    font-size: 2.4vh;
+    width: 33vh;
+    margin-left: 4vh;
+}
+
+#rodape {
+    height: 8vh;
+    display: flex;
+    ;
+    align-items: center;
+    text-align: center;
+    margin-left: 5%;
+    font-weight: bolder;
+}

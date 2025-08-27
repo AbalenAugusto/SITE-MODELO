@@ -1,0 +1,135 @@
+* {
+    margin: 0%;
+}
+
+.logos {
+    fill: red;
+    height: 7vh;
+    width: 7vh;
+    padding-left: 2vh;
+}
+
+header {
+    display: flex;
+    gap: 5%;
+    align-items: center;
+    background-color: #b3f0ff;
+    height: 10vh;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    gap: 3%;
+    align-items: center;
+    padding-bottom: 1vh;
+    padding-top: 0.5vh;
+}
+
+#vector {
+    margin-top: 2.6vh;
+    width: 100vh;
+}
+
+.localizacao {
+    fill: black;
+    height: 4vh;
+    margin-left: 60vh;
+    padding-top: 1vh;
+}
+
+.pesquisa {
+    fill: black;
+    height: 4vh;
+    padding-top: 1vh;
+}
+
+
+
+#abas {
+    display: flex;
+    justify-content: center;
+    padding-top: 1vh;
+    padding-left: 1vh;
+    font-weight: bolder;
+    color: black;
+}
+
+a {
+    text-decoration: none
+}
+
+
+#about {
+    height: 90vh;
+    background-image: url(fundo_mar.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 10%);
+    background-blend-mode: multiply;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+#cadastro {
+    height: 50vh;
+    width: 50%;
+    background-color: #b3f0ff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 15px;
+    padding: 10px;
+    margin: auto;
+
+}
+
+legend { margin-top: 100px;
+    font-size: 4vh;
+text-align: center;
+color: white;}
+
+h1 {
+    padding-top: 0.7vh;
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    font-size: 4vh;
+    margin-top: 2vh;
+
+}
+
+h4 { font-size: 4vh;
+    padding-left: 6vh;
+    color: antiquewhite;}
+
+input {
+    height: 4vh;
+    width: 50vh;
+    font-size: 3vh;
+
+    margin-top: 2vh;
+    border-radius: 2%;
+}
+
+#enviar {width: 25vh;
+
+margin: auto;
+display: inline-block;
+
+}
+
+
+#rodape {
+    height: 8vh;
+    display: flex;
+    ;
+    align-items: center;
+    text-align: center;
+    margin-left: 5%;
+    font-weight: bolder;
+}
